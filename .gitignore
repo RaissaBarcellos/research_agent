@@ -1,0 +1,6 @@
+research-agent-env/
+venv/
+__pycache__/
+.env
+.vscode/
+pdfs/
